@@ -3,273 +3,554 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Samyak Rastogi — ECE student focused on VLSI, RTL design, Verilog HDL and FPGA development.">
-  <title>Samyak Rastogi | VLSI & FPGA Portfolio</title>
+  <meta name="description" content="Samyak Rastogi — B.Tech Electronics and Communication Engineering student focused on RTL Design, VLSI Design, Digital Electronics, FPGA Development, and Processor Architecture.">
+  <title>Samyak Rastogi | VLSI, RTL &amp; FPGA Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page-glow"></div>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home"><span class="brand-mark">SR</span><span>Samyak<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
-        <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
-      </div>
-    </nav>
-  </header>
+  <div class="desktop-backdrop" aria-hidden="true"></div>
 
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> VLSI DESIGN · RTL DEVELOPMENT · FPGA</p>
-        <h1>Designing digital logic.<br><span class="gradient-text">Building what’s next.</span></h1>
-        <p class="hero-intro">I’m Samyak Rastogi, an Electronics and Communication Engineering student focused on VLSI design, RTL development, digital logic, and FPGA implementation.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
-          <a class="button button-secondary" href="#contact">Get in touch</a>
+  <div class="window-frame">
+    <div class="terminal-window" role="region" aria-label="Portfolio window">
+      <!-- macOS Terminal Title Bar (decorative window controls only) -->
+      <div class="window-titlebar">
+        <div class="traffic-lights" aria-hidden="true">
+          <span class="light light-red"></span>
+          <span class="light light-yellow"></span>
+          <span class="light light-green"></span>
         </div>
-        <div class="hero-meta"><span>Based in Bengaluru, India</span><span class="meta-line"></span><span>Open to learning & opportunities</span></div>
+        <div class="window-title">samyak-rastogi — vlsi-rtl-portfolio</div>
+        <div class="window-status" aria-hidden="true">
+          <span class="status-pulse"></span>
+          <span>ONLINE</span>
+        </div>
       </div>
-      <div class="hero-visual" aria-label="Abstract digital circuit illustration">
-        <div class="visual-top"><span>RTL / FPGA</span><span class="live-label">● SYSTEM ONLINE</span></div>
-        <div class="chip-wrap">
-          <div class="circuit-lines"></div>
-          <div class="chip">
-            <div class="chip-inner">
-              <span class="chip-label">DIGITAL</span>
-              <strong>SR</strong>
-              <span class="chip-label">LOGIC CORE</span>
+
+      <!-- Standard Clickable Navigation -->
+      <header class="site-header">
+        <nav class="nav" aria-label="Main navigation">
+          <a class="brand" href="#home">
+            <span class="brand-mark">SR</span>
+            <span class="brand-name">Samyak<span class="accent-green">.</span></span>
+          </a>
+
+          <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav-links" id="primary-nav">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a class="nav-cta" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section class="hero section-block" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              RTL DESIGN · VLSI · FPGA · PROCESSOR ARCHITECTURE
+            </p>
+            <h1>
+              Designing digital logic.<br>
+              <span class="accent-text">Building reliable hardware.</span>
+            </h1>
+            <p class="hero-intro">
+              I’m Samyak Rastogi, a B.Tech Electronics and Communication Engineering student focused on RTL Design, VLSI Design, Digital Electronics, FPGA Development, and Processor Architecture.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">Explore Projects <span aria-hidden="true">↘</span></a>
+              <a class="button button-secondary" href="#contact">Get in Touch</a>
+            </div>
+            <div class="hero-meta">
+              <span>Bengaluru, India</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Presidency University</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>B.Tech ECE (2023–2027)</span>
             </div>
           </div>
-          <span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span>
-          <span class="trace trace-a"></span><span class="trace trace-b"></span><span class="trace trace-c"></span>
-        </div>
-        <div class="visual-bottom"><span>VERILOG HDL</span><span>ARTIX-7</span><span>RTL DESIGN</span></div>
-      </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
 
-    
-<section class="section container" id="about">
-  <div class="section-heading">
-    <p class="eyebrow">01 / ABOUT</p>
-    <h2>Designing logic.<br>Building digital systems.</h2>
-  </div>
+          <div class="hero-visual" aria-label="Abstract digital logic core illustration">
+            <div class="visual-bar">
+              <span>RTL / FPGA VIEW</span>
+              <span class="accent-green">● ACTIVE</span>
+            </div>
+            <div class="chip-stage">
+              <div class="chip-grid" aria-hidden="true"></div>
+              <div class="chip-package">
+                <span class="pin pin-top"></span>
+                <span class="pin pin-right"></span>
+                <span class="pin pin-bottom"></span>
+                <span class="pin pin-left"></span>
+                <div class="chip-die">
+                  <span class="chip-label">DIGITAL</span>
+                  <strong>SR</strong>
+                  <span class="chip-label">LOGIC CORE</span>
+                </div>
+              </div>
+              <span class="node node-a" aria-hidden="true"></span>
+              <span class="node node-b" aria-hidden="true"></span>
+              <span class="node node-c" aria-hidden="true"></span>
+              <span class="trace trace-a" aria-hidden="true"></span>
+              <span class="trace trace-b" aria-hidden="true"></span>
+              <span class="trace trace-c" aria-hidden="true"></span>
+            </div>
+            <div class="visual-bar visual-bar-bottom">
+              <span>VERILOG HDL</span>
+              <span>VIVADO / MODELSIM</span>
+              <span>RTL-TO-GDSII</span>
+            </div>
+          </div>
+        </section>
 
-  <div class="about-content">
-    <p class="about-lead">
-      Focused on RTL design, digital logic, and frontend VLSI development.
-    </p>
+        <!-- About -->
+        <section class="section section-block" id="about">
+          <div class="section-grid-about">
+            <div class="section-heading">
+              <p class="eyebrow">01 / ABOUT</p>
+              <h2>Designing logic.<br>Building digital systems.</h2>
+            </div>
 
-    <p>
-      I’m pursuing a B.Tech in Electronics and Communication Engineering
-      at Presidency University, Bengaluru. My primary interest lies in
-      frontend VLSI design, where I use Verilog HDL to develop digital
-      circuits, write testbenches, simulate RTL designs, and analyze
-      waveforms.
-    </p>
+            <div class="about-content">
+              <p class="about-lead">
+                Focused on RTL design, digital electronics, FPGA implementation, and processor architecture.
+              </p>
+              <p>
+                I’m pursuing a B.Tech in Electronics and Communication Engineering at Presidency University, Bengaluru. My primary interest lies in frontend VLSI design, where I use Verilog HDL to develop digital circuits, write testbenches, simulate RTL designs, and analyze waveforms.
+              </p>
+              <p>
+                Through hands-on projects using Vivado, ModelSim, WSL, FPGA platforms, and open-source RTL-to-GDSII EDA tools, I am building practical strength in RTL design, functional verification, synthesis, and processor datapath implementation.
+              </p>
+              <div class="about-facts">
+                <div class="fact-item">
+                  <strong>2023–2027</strong>
+                  <span>B.Tech ECE</span>
+                </div>
+                <div class="fact-item">
+                  <strong>RTL &amp; VLSI</strong>
+                  <span>Primary Focus</span>
+                </div>
+                <div class="fact-item">
+                  <strong>Verilog HDL</strong>
+                  <span>Hardware Design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
-    <p>
-      Through hands-on projects using Xilinx Vivado and FPGA platforms,
-      I am developing my understanding of RTL design, functional
-      verification, synthesis, and digital hardware implementation.
-      I aim to build a career in the semiconductor industry, specializing
-      in frontend design and RTL development.
-    </p>
+        <!-- Skills / Technical Tools -->
+        <section class="section section-block section-tinted" id="skills">
+          <div class="section-heading">
+            <p class="eyebrow">02 / TOOLKIT</p>
+            <h2>Technical skills &amp; EDA tools</h2>
+            <p class="section-subtitle">
+              HDL design, RTL simulation, FPGA workflows, Linux-based tooling, and digital architecture fundamentals.
+            </p>
+          </div>
 
-    <div class="about-facts">
-      <div><strong>2023–2027</strong><span>B.Tech ECE</span></div>
-      <div><strong>RTL</strong><span>Primary Interest</span></div>
-      <div><strong>Verilog</strong><span>HDL Development</span></div>
+          <div class="skills-grid">
+            <article class="skill-card">
+              <div class="card-header-row">
+                <span class="skill-glyph" aria-hidden="true">⌘</span>
+                <span class="card-index">01</span>
+              </div>
+              <h3>RTL Design &amp; HDL</h3>
+              <p>Verilog HDL</p>
+              <div class="tag-list">
+                <span>RTL Coding</span>
+                <span>Combinational Logic</span>
+                <span>Sequential Logic</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="card-header-row">
+                <span class="skill-glyph glyph-cyan" aria-hidden="true">▦</span>
+                <span class="card-index">02</span>
+              </div>
+              <h3>FPGA &amp; Simulation</h3>
+              <p>Vivado · ModelSim</p>
+              <div class="tag-list">
+                <span>RTL Simulation</span>
+                <span>Synthesis</span>
+                <span>Artix-7 FPGA</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="card-header-row">
+                <span class="skill-glyph" aria-hidden="true">⌬</span>
+                <span class="card-index">03</span>
+              </div>
+              <h3>Linux &amp; Open-Source EDA</h3>
+              <p>WSL · Open-Source RTL-to-GDSII EDA Tools</p>
+              <div class="tag-list">
+                <span>WSL</span>
+                <span>RTL-to-GDSII Flow</span>
+                <span>EDA Tools</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="card-header-row">
+                <span class="skill-glyph glyph-cyan" aria-hidden="true">◈</span>
+                <span class="card-index">04</span>
+              </div>
+              <h3>Digital &amp; Architecture</h3>
+              <p>Digital Electronics · Processor Architecture</p>
+              <div class="tag-list">
+                <span>Boolean Logic</span>
+                <span>FSM</span>
+                <span>CMOS Fundamentals</span>
+                <span>Testbenches</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section section-block" id="projects">
+          <div class="project-heading">
+            <div class="section-heading">
+              <p class="eyebrow">03 / COMPLETED PROJECTS</p>
+              <h2>Projects in practice</h2>
+              <p class="section-subtitle">
+                Five completed RTL, FPGA, and processor architecture projects. Select any card to inspect details or open its GitHub repository.
+              </p>
+            </div>
+            <div class="filter-bar" role="tablist" aria-label="Filter projects">
+              <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All (5)</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="fpga-logic">FPGA &amp; Logic (2)</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="rtl-modules">RTL Modules (2)</button>
+              <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="processor">Processor (1)</button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- 01: 4-Bit ALU -->
+            <article class="project-card" data-category="fpga-logic" data-project-id="alu" tabindex="0" role="button" aria-label="View details for 4-Bit ALU">
+              <div class="project-top">
+                <span class="project-type">DIGITAL DESIGN · FPGA</span>
+                <div class="project-meta-right">
+                  <span class="status-badge">COMPLETED</span>
+                  <span class="card-index">01</span>
+                </div>
+              </div>
+              <div class="project-art alu-art">
+                <svg
+                  class="alu-diagram"
+                  viewBox="0 0 320 156"
+                  role="img"
+                  aria-label="4-bit ALU block diagram with inputs A[3:0] and B[3:0] from the top, OP[2:0] from the left, and RESULT[3:0] output at the bottom"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <marker id="alu-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                      <path d="M2 1.5 L8.5 5 L2 8.5" fill="none" stroke="var(--cyan)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </marker>
+                  </defs>
+
+                  <!-- Top Operand Inputs -->
+                  <text class="alu-label" x="142" y="19" text-anchor="middle">A[3:0]</text>
+                  <line class="alu-signal" x1="142" y1="26" x2="142" y2="51" marker-end="url(#alu-arrow)" />
+
+                  <text class="alu-label" x="198" y="19" text-anchor="middle">B[3:0]</text>
+                  <line class="alu-signal" x1="198" y1="26" x2="198" y2="51" marker-end="url(#alu-arrow)" />
+
+                  <!-- Left Operation Select Input -->
+                  <text class="alu-label" x="66" y="81" text-anchor="end" dominant-baseline="middle">OP[2:0]</text>
+                  <line class="alu-signal" x1="74" y1="80" x2="111" y2="80" marker-end="url(#alu-arrow)" />
+
+                  <!-- Trapezoidal ALU Symbol -->
+                  <polygon
+                    class="alu-trapezoid"
+                    points="104,54 236,54 216,106 124,106"
+                  />
+                  <text class="alu-title" x="170" y="81" text-anchor="middle" dominant-baseline="middle">4-bit ALU</text>
+
+                  <!-- Bottom Result Output -->
+                  <line class="alu-signal" x1="170" y1="106" x2="170" y2="128" marker-end="url(#alu-arrow)" />
+                  <text class="alu-label" x="170" y="144" text-anchor="middle">RESULT[3:0]</text>
+                </svg>
+              </div>
+              <h3>4-Bit ALU</h3>
+              <p>A compact arithmetic logic unit project exploring arithmetic and logic operations through modular Verilog design and FPGA workflow.</p>
+              <div class="tag-list">
+                <span>Verilog</span>
+                <span>ALU</span>
+                <span>Vivado</span>
+              </div>
+              <div class="project-footer">
+                <a class="repo-link" href="https://github.com/Samyak0039/4-Bit-ALU" target="_blank" rel="noopener noreferrer">GitHub Repository <span aria-hidden="true">↗</span></a>
+                <span class="details-hint">Details <span aria-hidden="true">+</span></span>
+              </div>
+            </article>
+
+            <!-- 02: Programmable Frequency Divider -->
+            <article class="project-card" data-category="rtl-modules" data-project-id="freq-divider" tabindex="0" role="button" aria-label="View details for Programmable Frequency Divider">
+              <div class="project-top">
+                <span class="project-type">RTL · DIGITAL DESIGN</span>
+                <div class="project-meta-right">
+                  <span class="status-badge">COMPLETED</span>
+                  <span class="card-index">02</span>
+                </div>
+              </div>
+              <div class="project-art waveform-art">
+                <img
+                  class="project-art-img"
+                  src="assets/freq-divider-timing.jpg"
+                  alt="Programmable frequency divider timing diagram for N = 3 showing CLK input, divided OUT waveform across 3 CLK cycles, and fOUT = fCLK / 2N"
+                  width="2000"
+                  height="667"
+                  loading="lazy"
+                >
+              </div>
+              <h3>Programmable Frequency Divider</h3>
+              <p>A Verilog-based frequency divider with a 4-bit programmable input, synchronous reset, and a divided output signal.</p>
+              <div class="tag-list">
+                <span>Verilog</span>
+                <span>RTL</span>
+                <span>Simulation</span>
+              </div>
+              <div class="project-footer">
+                <a class="repo-link" href="https://github.com/Samyak0039/Programmable-Frequency-Divider" target="_blank" rel="noopener noreferrer">GitHub Repository <span aria-hidden="true">↗</span></a>
+                <span class="details-hint">Details <span aria-hidden="true">+</span></span>
+              </div>
+            </article>
+
+            <!-- 03: FPGA Digital Clock -->
+            <article class="project-card" data-category="fpga-logic" data-project-id="fpga-clock" tabindex="0" role="button" aria-label="View details for FPGA Digital Clock">
+              <div class="project-top">
+                <span class="project-type">FPGA · VERILOG HDL</span>
+                <div class="project-meta-right">
+                  <span class="status-badge">COMPLETED</span>
+                  <span class="card-index">03</span>
+                </div>
+              </div>
+              <div class="project-art clock-art" aria-hidden="true">
+                <div class="clock-face">
+                  <span>12</span>
+                  <i></i>
+                  <b></b>
+                  <em></em>
+                </div>
+                <div class="art-caption">00 : 00 : 00</div>
+              </div>
+              <h3>FPGA Digital Clock</h3>
+              <p>A modular digital clock implemented in Verilog HDL for a Xilinx Artix-7 FPGA, with separate clock-divider and time-counter modules.</p>
+              <div class="tag-list">
+                <span>Verilog</span>
+                <span>Vivado</span>
+                <span>Artix-7</span>
+                <span>ILA</span>
+              </div>
+              <div class="project-footer">
+                <a class="repo-link" href="https://github.com/Samyak0039/FPGA-Digital-Clock" target="_blank" rel="noopener noreferrer">GitHub Repository <span aria-hidden="true">↗</span></a>
+                <span class="details-hint">Details <span aria-hidden="true">+</span></span>
+              </div>
+            </article>
+
+            <!-- 04: Synchronous FIFO -->
+            <article class="project-card" data-category="rtl-modules" data-project-id="fifo" tabindex="0" role="button" aria-label="View details for Synchronous FIFO">
+              <div class="project-top">
+                <span class="project-type">RTL · DIGITAL DESIGN</span>
+                <div class="project-meta-right">
+                  <span class="status-badge">COMPLETED</span>
+                  <span class="card-index">04</span>
+                </div>
+              </div>
+              <div class="project-art fifo-art" aria-hidden="true">
+                <div class="fifo-label">FIFO MEMORY</div>
+                <div class="fifo-visual">
+                  <span class="fifo-pointer write-pointer">WR →</span>
+                  <div class="fifo-cells">
+                    <span>DATA</span>
+                    <span>DATA</span>
+                    <span>...</span>
+                    <span>DATA</span>
+                  </div>
+                  <span class="fifo-pointer read-pointer">← RD</span>
+                </div>
+                <div class="art-caption">8-BIT DATA · 16 DEPTH</div>
+              </div>
+              <h3>Synchronous FIFO</h3>
+              <p>An 8-bit wide, 16-depth synchronous FIFO implemented in Verilog HDL, featuring read/write pointer management, full and empty detection, and overflow/underflow protection.</p>
+              <div class="tag-list">
+                <span>Verilog</span>
+                <span>FIFO</span>
+                <span>Vivado</span>
+                <span>Verification</span>
+              </div>
+              <div class="project-footer">
+                <a class="repo-link" href="https://github.com/Samyak0039/Synchronous-FIFO" target="_blank" rel="noopener noreferrer">GitHub Repository <span aria-hidden="true">↗</span></a>
+                <span class="details-hint">Details <span aria-hidden="true">+</span></span>
+              </div>
+            </article>
+
+            <!-- 05: 8-Bit Mini CPU (Featured Full-Width Card) -->
+            <article class="project-card project-card-featured" data-category="processor" data-project-id="mini-cpu" tabindex="0" role="button" aria-label="View details for 8-Bit Mini CPU">
+              <div class="featured-body">
+                <div class="project-top">
+                  <span class="project-type">PROCESSOR ARCHITECTURE · RTL DESIGN</span>
+                  <div class="project-meta-right">
+                    <span class="status-badge">COMPLETED</span>
+                    <span class="card-index">05</span>
+                  </div>
+                </div>
+                <h3>8-Bit Mini CPU</h3>
+                <p>Designed and implemented an 8-bit processor with a custom instruction set and datapath using Verilog HDL. The project includes ALU operations, accumulator-based processing, program counter, instruction execution and control flow.</p>
+                <div class="tag-list">
+                  <span>Verilog HDL</span>
+                  <span>8-Bit Processor</span>
+                  <span>Custom ISA</span>
+                  <span>Datapath</span>
+                  <span>ALU</span>
+                  <span>Control Flow</span>
+                </div>
+                <div class="project-footer">
+                  <a class="repo-link" href="https://github.com/Samyak0039/8-bit-Mini-CPU" target="_blank" rel="noopener noreferrer">GitHub Repository <span aria-hidden="true">↗</span></a>
+                  <span class="details-hint">Details <span aria-hidden="true">+</span></span>
+                </div>
+              </div>
+
+              <div class="project-art cpu-art" aria-hidden="true">
+                <div class="cpu-header">8-BIT DATAPATH OVERVIEW</div>
+                <div class="cpu-diagram">
+                  <div class="cpu-node cpu-node-cyan">
+                    <span>PROGRAM</span>
+                    <strong>PC</strong>
+                  </div>
+                  <span class="cpu-arrow">→</span>
+                  <div class="cpu-node">
+                    <span>EXECUTION</span>
+                    <strong>CTRL</strong>
+                  </div>
+                  <span class="cpu-arrow">→</span>
+                  <div class="cpu-node cpu-node-green">
+                    <span>PROCESSING</span>
+                    <strong>ACC</strong>
+                  </div>
+                  <span class="cpu-arrow">↔</span>
+                  <div class="cpu-node cpu-node-cyan">
+                    <span>OPERATIONS</span>
+                    <strong>ALU</strong>
+                  </div>
+                </div>
+                <div class="cpu-bus">
+                  <span>CUSTOM ISA</span>
+                  <span>INSTRUCTION EXECUTION</span>
+                  <span>CONTROL FLOW</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section class="section section-block section-tinted" id="education">
+          <div class="education-layout">
+            <div class="section-heading">
+              <p class="eyebrow">04 / EDUCATION</p>
+              <h2>Learning with<br>purpose.</h2>
+            </div>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-date">2023 — 2027</span>
+                <div>
+                  <h3>B.Tech — Electronics &amp; Communication Engineering</h3>
+                  <p>Presidency University · Bengaluru, India</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-date">CERTIFICATIONS</span>
+                <div>
+                  <h3>Digital Design with Verilog</h3>
+                  <p>NPTEL</p>
+                  <h3 class="second-cert">CMOS Digital VLSI Design</h3>
+                  <p>NPTEL</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section-block contact-section" id="contact">
+          <div class="contact-inner">
+            <p class="eyebrow">05 / CONTACT</p>
+            <h2>
+              Let’s connect and<br>
+              <span class="accent-text">build digital hardware.</span>
+            </h2>
+            <p class="contact-copy">
+              I’m interested in opportunities and conversations in RTL Design, VLSI Design, Digital Electronics, FPGA Development, and Processor Architecture.
+            </p>
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:samyak12005@gmail.com">Email Me <span aria-hidden="true">↗</span></a>
+              <a class="button button-secondary" href="https://www.linkedin.com/in/samyakrastogi/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a class="button button-secondary" href="https://github.com/Samyak0039" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Window Footer Status Bar -->
+      <footer class="window-footer">
+        <a class="brand brand-small" href="#home">
+          <span class="brand-mark">SR</span>
+          <span>Samyak Rastogi</span>
+        </a>
+        <span class="footer-meta">Designed &amp; built with HTML, CSS &amp; JavaScript</span>
+        <span class="footer-meta">© <span id="year"></span> Samyak Rastogi</span>
+      </footer>
     </div>
   </div>
-</section>
 
-<section class="section skills-section" id="skills">
-  <div class="container">
-    <div class="section-heading">
-      <p class="eyebrow">02 / TOOLKIT</p>
-      <h2>Frontend VLSI toolkit</h2>
-      <p class="section-subtitle">
-        HDL design, RTL simulation, verification fundamentals,
-        and FPGA development tools.
-      </p>
-    </div>
-
-    <div class="skills-grid">
-
-      <article class="skill-card">
-        <span class="skill-index">01</span>
-        <div class="skill-icon">⌘</div>
-        <h3>RTL Design</h3>
-        <p>Verilog HDL</p>
-        <div class="skill-tags">
-          <span>RTL Coding</span>
-          <span>Combinational Logic</span>
-          <span>Sequential Logic</span>
+  <!-- Interactive Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal" hidden>
+    <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-titlebar">
+        <div class="traffic-lights" aria-hidden="true">
+          <span class="light light-red"></span>
+          <span class="light light-yellow"></span>
+          <span class="light light-green"></span>
         </div>
-      </article>
-
-      <article class="skill-card">
-        <span class="skill-index">02</span>
-        <div class="skill-icon">▦</div>
-        <h3>EDA & Design Tools</h3>
-        <p>Xilinx Vivado · ModelSim</p>
-        <div class="skill-tags">
-          <span>RTL Simulation</span>
-          <span>Synthesis</span>
-          <span>Artix-7 FPGA</span>
-        </div>
-      </article>
-
-      <article class="skill-card">
-        <span class="skill-index">03</span>
-        <div class="skill-icon">◈</div>
-        <h3>Digital Design Concepts</h3>
-        <p>Digital Electronics · CMOS Fundamentals</p>
-        <div class="skill-tags">
-          <span>Boolean Logic</span>
-          <span>FSM</span>
-          <span>Digital Circuits</span>
-        </div>
-      </article>
-
-      <article class="skill-card">
-        <span class="skill-index">04</span>
-        <div class="skill-icon">⌬</div>
-        <h3>Functional Verification</h3>
-        <p>Testbench Development · Simulation Debugging</p>
-        <div class="skill-tags">
-          <span>Waveform Analysis</span>
-          <span>Testbenches</span>
-          <span>RTL Debugging</span>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-
-    <section class="section container" id="projects">
-      <div class="section-heading project-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects in practice</h2><p class="section-subtitle">Selected RTL and FPGA projects demonstrating digital design, simulation, and hardware implementation.</p></div><span class="project-count">05 PROJECTS</span></div>
-      <div class="projects-grid">
-        <article class="project-card featured">
-          <div class="project-top"><span class="project-type">FPGA · VERILOG HDL</span><span class="project-number">01</span></div>
-          <div class="project-art clock-art"><div class="clock-face"><span>12</span><i></i><b></b><em></em></div><div class="art-caption">00 : 00 : 00</div></div>
-          <h3>FPGA Digital Clock</h3>
-          <p>A modular digital clock implemented in Verilog HDL for a Xilinx Artix-7 FPGA, with separate clock-divider and time-counter modules.</p>
-          <div class="project-tags"><span>Verilog</span><span>Vivado</span><span>Artix-7</span><span>ILA</span></div>
-          <a class="text-link" href="https://github.com/Samyak0039/FPGA-Digital-Clock" target="_blank" rel="noopener">View repository <span>↗</span></a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">RTL · DIGITAL DESIGN</span><span class="project-number">02</span></div>
-          <div class="project-art waveform-art"><div class="wave-label">CLK</div><div class="wave-line"></div><div class="wave-label">OUT</div><div class="wave-line wave-line-short"></div><div class="wave-caption">fOUT = fCLK / 2N</div></div>
-          <h3>Programmable Frequency Divider</h3>
-          <p>A Verilog-based frequency divider with a 4-bit programmable input, synchronous reset and a divided output signal.</p>
-          <div class="project-tags"><span>Verilog</span><span>RTL</span><span>Simulation</span></div>
-          <a class="text-link" href="https://github.com/Samyak0039/Programmable-Frequency-Divider" target="_blank" rel="noopener">View repository <span>↗</span></a>
-        </article>
-
-<article class="project-card">
-  <div class="project-top">
-    <span class="project-type">RTL · DIGITAL DESIGN</span>
-    <span class="project-number">03</span>
-  </div>
-
-  
-<div class="project-art fifo-art">
-  <div class="fifo-label">FIFO MEMORY</div>
-  <div class="fifo-visual">
-    <span class="fifo-pointer write-pointer">WR</span>
-    <div class="fifo-cells">
-      <span>DATA</span>
-      <span>DATA</span>
-      <span>DATA</span>
-      <span>...</span>
-      <span>DATA</span>
-    </div>
-    <span class="fifo-pointer read-pointer">RD</span>
-  </div>
-  <div class="fifo-caption">8-BIT DATA · 16 DEPTH</div>
-</div>
-
-
-  <h3>Synchronous FIFO Design</h3>
-
-  <p>
-    An 8-bit wide, 16-depth synchronous FIFO implemented
-    in Verilog HDL, featuring read/write pointer management,
-    full and empty detection, and overflow/underflow protection.
-  </p>
-
-  <div class="project-tags">
-    <span>Verilog</span>
-    <span>FIFO</span>
-    <span>Vivado</span>
-    <span>Verification</span>
-  </div>
-
-  <a class="text-link"
-     href="https://github.com/Samyak0039/Synchronous-FIFO"
-     target="_blank"
-     rel="noopener noreferrer">
-    View repository <span>↗</span>
-  </a>
-</article>
-
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">DIGITAL DESIGN · FPGA</span><span class="project-number">04</span></div>
-          <div class="project-art alu-art"><div class="alu-block">ALU</div><div class="alu-input">A[3:0] <span>→</span></div><div class="alu-output"><span>+</span><span>−</span><span>⊕</span><span>&</span></div><div class="alu-input">B[3:0] <span>→</span></div></div>
-          <h3>4-Bit Arithmetic Logic Unit</h3>
-          <p>A compact ALU project exploring arithmetic and logic operations through modular Verilog design and FPGA workflow.</p>
-          <div class="project-tags"><span>Verilog</span><span>ALU</span><span>Vivado</span></div>
-          <a class="text-link" href="https://github.com/Samyak0039/4-Bit-ALU" target="_blank" rel="noopener noreferrer">
-    View repository <span>↗</span>
-</a>
-        </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-type">SEMICONDUCTOR · AI</span><span class="project-number">05</span></div>
-          <div class="project-art silicon-art"><div class="wafer"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="silicon-caption">IMAGE RESTORATION / SR</div></div>
-          <h3>PixelSilicon — Semiconductor Image Restoration</h3>
-          <p>An AI-based project focused on restoration and super-resolution of degraded semiconductor inspection images.</p>
-          <div class="project-tags"><span>Python</span><span>PyTorch</span><span>Computer Vision</span></div>
-          <a class="text-link" href="https://github.com/Samyak0039/PixelSilicon" target="_blank" rel="noopener noreferrer">
-    View repository <span>↗</span>
-</a>
-        </article>
+        <span class="modal-window-title" id="modal-window-title">Project Details</span>
+        <button class="modal-close" type="button" id="modal-close" aria-label="Close project details">×</button>
       </div>
-    </section>
-
-    <section class="section education-section" id="education">
-      <div class="container education-layout">
-        <div class="section-heading"><p class="eyebrow">04 / EDUCATION</p><h2>Learning with<br>purpose.</h2></div>
-        <div class="timeline">
-          <div class="timeline-item"><span class="timeline-date">2023 — 2027</span><div><h3>B.Tech — Electronics & Communication Engineering</h3><p>Presidency University · Bengaluru, India</p></div></div>
-          <div class="timeline-item"><span class="timeline-date">CERTIFICATIONS</span><div><h3>Digital Design with Verilog</h3><p>NPTEL</p><h3 class="second-cert">CMOS Digital VLSI Design</h3><p>NPTEL</p></div></div>
+      <div class="modal-body">
+        <div class="modal-top-meta">
+          <span class="project-type" id="modal-type"></span>
+          <span class="status-badge">COMPLETED</span>
+        </div>
+        <h3 id="modal-title"></h3>
+        <p class="modal-description" id="modal-description"></p>
+        <div class="modal-section">
+          <h4>Key Highlights</h4>
+          <ul id="modal-highlights"></ul>
+        </div>
+        <div class="tag-list" id="modal-tags"></div>
+        <div class="modal-actions">
+          <a class="button button-primary" id="modal-repo-link" href="#" target="_blank" rel="noopener noreferrer">Open GitHub Repository <span aria-hidden="true">↗</span></a>
+          <button class="button button-secondary" type="button" id="modal-dismiss">Close</button>
         </div>
       </div>
-    </section>
+    </div>
+  </div>
 
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <p class="eyebrow">05 / CONTACT</p><h2>Let’s connect and<br><span class="gradient-text">build something meaningful.</span></h2>
-        <p class="contact-copy">I’m interested in opportunities and conversations in VLSI design, RTL development, functional verification, and FPGA engineering.</p>
-        <div class="contact-actions">
-          <a class="button button-primary" href="mailto:samyak12005@gmail.com">Email me <span>↗</span></a>
-          <a class="button button-secondary" href="https://www.linkedin.com/in/samyakrastogi/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="button button-secondary" href="https://github.com/Samyak0039" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">SR</span><span>Samyak<span class="brand-dot">.</span></span></a><span>Designed & built with HTML, CSS and JavaScript.</span><span>© <span id="year"></span> Samyak Rastogi</span></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
